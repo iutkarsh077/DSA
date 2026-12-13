@@ -5,8 +5,8 @@ using namespace std;
 
 int main() {
      char ch = 'A';
-    char lower = tolower(ch);
-    cout << "Lowercase equivalent of " << ch << " is " << lower << std::endl;
-    return 0;
+   char lowerCh = static_cast<char>(std::tolower(static_cast<unsigned char>(ch)));
+    
+    std::cout << "Lowercase: " << lowerCh << std::endl; // Output: g
     return 0;
 }
